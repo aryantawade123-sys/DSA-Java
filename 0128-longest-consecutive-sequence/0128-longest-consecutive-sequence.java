@@ -6,7 +6,7 @@ class Solution {
             }
             int best = 0;
             for(int n : set) {
-                if(!set.contains(n - 1)) {  // only check for one direction
+                if(!set.contains(n - 1)) {  
                     int m = n + 1;
                     while(set.contains(m)) {
                         m++;
