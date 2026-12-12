@@ -1,19 +1,20 @@
 class Solution {
     public int[] twoSum(int[]numbers, int target) {
-     int start =0;
-     int end=numbers.length-1;
-     while(start<end){
-        int sum=numbers[start]+numbers[end];
-          if(sum == target){
-            return new int[] {start +1,end+1};
-          }
-          else if (sum< target){
-            start++;
-          }
-          else{
-            end--;
-          }
-     }
-     return new int []{-1,-1};
+    int L=0; int R=numbers.length-1;
+    while(L<R){
+        int sum=numbers[L]+numbers[R];
+        if(sum==target){
+            return new int []{L+1,R+1};
+        }
+        if(sum<target){
+            L++;
+
+        }else {
+            R--;
+            
+        }
     }
-}
+    return new int[]{-1,-1};
+    }
+     
+    }
