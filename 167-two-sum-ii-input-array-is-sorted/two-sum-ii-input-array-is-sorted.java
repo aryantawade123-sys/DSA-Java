@@ -1,17 +1,20 @@
 class Solution {
-    public int[] twoSum(int[] numbers, int target) {
-        Map<Integer, Integer> map = new HashMap<>();
-        
-        for (int i = 0; i < numbers.length; i++) {
-            int complement = target - numbers[i];
-            
-            if (map.containsKey(complement)) {
-                return new int[] {map.get(complement) + 1, i + 1}; // 1-based index
-            }
-            
-            map.put(numbers[i], i); // store current number with index
+    public int[] twoSum(int[]numbers, int target) {
+    int L=0; int R=numbers.length-1;
+    while(L<R){
+        int sum=numbers[L]+numbers[R];
+        if(sum==target){
+            return new int []{L+1,R+1};
         }
-        
-        return new int[] {-1, -1}; // no solution
+        if(sum<target){
+            L++;
+
+        }else {
+            R--;
+            
+        }
     }
-}
+    return new int[]{-1,-1};
+    }
+     
+    }
