@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1872-stone-game-viii](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1882-process-tasks-using-servers) |
 | [2029-stone-game-ix](https://github.com/aryantawade123-sys/DSA-Java/tree/master/2029-stone-game-ix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/aryantawade123-sys/DSA-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/aryantawade123-sys/DSA-Java/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/aryantawade123-sys/DSA-Java/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/aryantawade123-sys/DSA-Java/tree/master/2256-minimum-average-difference) |
@@ -309,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1872-stone-game-viii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryantawade123-sys/DSA-Java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/aryantawade123-sys/DSA-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/aryantawade123-sys/DSA-Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/aryantawade123-sys/DSA-Java/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aryantawade123-sys/DSA-Java/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -551,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0835-image-overlap](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1267-count-servers-that-communicate) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/aryantawade123-sys/DSA-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/aryantawade123-sys/DSA-Java/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/aryantawade123-sys/DSA-Java/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/aryantawade123-sys/DSA-Java/tree/master/3882-minimum-xor-path-in-a-grid) |
