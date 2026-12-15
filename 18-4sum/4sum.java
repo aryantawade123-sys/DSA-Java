@@ -5,13 +5,17 @@ class Solution {
         int n = nums.length;
         for (int i = 0; i < n - 3; i++) {
             for (int j = i + 1; j < n - 2; j++) {
-                Set<Long> seen = new HashSet<>();
-                for (int k = j + 1; k < n; k++) {
-                    long fourth = (long) target - nums[i] - nums[j] - nums[k];
-                    if (seen.contains(fourth)) {
-                        res.add(Arrays.asList(nums[i], nums[j], (int) fourth, nums[k]));
+                int left = j + 1, right = n - 1;
+                while (left < right) {
+                    long sum = (long) nums[i] + nums[j] + nums[left] + nums[right];
+
+                    if (sum == target) {
+                        res.add(Arrays.asList(nums[i], nums[j], nums[left++], nums[right--]));
+                    } else if (sum < target) {
+                        left++;
+                    } else {
+                        right--;
                     }
-                    seen.add((long) nums[k]);
                 }
             }
         }
