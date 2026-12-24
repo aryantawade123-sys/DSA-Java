@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0835-image-overlap](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0877-stone-game) |
+| [0904-fruit-into-baskets](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0904-fruit-into-baskets) |
 | [1140-stone-game-ii](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1140-stone-game-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1254-number-of-closed-islands) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0217-contains-duplicate) |
 | [0560-subarray-sum-equals-k](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0560-subarray-sum-equals-k) |
+| [0904-fruit-into-baskets](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0904-fruit-into-baskets) |
 | [1096-brace-expansion-ii](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1357-apply-discount-every-n-orders) |
@@ -489,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0209-minimum-size-subarray-sum) |
+| [0904-fruit-into-baskets](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0904-fruit-into-baskets) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
