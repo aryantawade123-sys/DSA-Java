@@ -270,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0009-palindrome-number) |
+| [0319-bulb-switcher](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0836-rectangle-overlap) |
@@ -755,4 +756,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0075-sort-colors) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
