@@ -1,20 +1,20 @@
 class Solution {
     public int totalFruit(int[] fruits) {
-        int n = fruits.length;
-        int l = 0, maxFruits = 0; 
-        Map<Integer, Integer> map = new HashMap<>();
-        for (int r = 0; r < n; r++) { 
-            int rightFruit = fruits[r];
-            map.put(rightFruit, map.getOrDefault(rightFruit, 0) + 1); 
-            while (map.size() > 2) { 
-                int leftFruit = fruits[l];
-                map.put(leftFruit, map.get(leftFruit) - 1); 
-                if (map.get(leftFruit) == 0) { 
-                    map.remove(leftFruit); 
+        int l=0,r=0,MaxLen=0;
+        HashSet<Integer> set=new HashSet<>();
+        for (r=0;r<fruits.length;r++){
+            set.add(fruits[r]);
+            if(set.size()>2){
+                l=r;
+                set.clear();
+                set.add(fruits[r]);
+                set.add(fruits[r-1]);
+                while(l>0 && set.contains(fruits[l-1])){
+                    l--;
                 }
-                l++; 
             }
-            maxFruits = Math.max(maxFruits, r - l + 1); 
+            MaxLen=Math.max(MaxLen,r-l+1);
         }
-        return maxFruits;
-    }}
+        return MaxLen;
+    }
+}
