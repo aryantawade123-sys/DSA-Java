@@ -12,5 +12,4 @@ class Solution {
             suffix *= nums[i]; 
         }
         return ans; 
-    }
-}
+    }}
