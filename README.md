@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0303-range-sum-query-immutable) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0209-minimum-size-subarray-sum) |
+| [0238-product-of-array-except-self](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1004-max-consecutive-ones-iii) |
