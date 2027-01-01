@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0904-fruit-into-baskets) |
 | [1096-brace-expansion-ii](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1096-brace-expansion-ii) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aryantawade123-sys/DSA-Java/tree/master/1202-smallest-string-with-swaps) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0115-distinct-subsequences) |
+| [0242-valid-anagram](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0301-remove-invalid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0680-valid-palindrome-ii) |
