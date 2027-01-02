@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0068-text-justification) |
 | [0075-sort-colors](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0079-word-search) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0217-contains-duplicate) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0217-contains-duplicate) |
@@ -195,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0068-text-justification) |
 | [0079-word-search](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/aryantawade123-sys/DSA-Java/tree/master/0091-decode-ways) |
